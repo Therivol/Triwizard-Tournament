@@ -1,0 +1,105 @@
+inspect lecternscrpt
+inspect lectern
+help
+help
+inspect lectern
+help
+scrpt
+hello
+quit
+help
+quit
+help
+inv
+inv
+inspect
+inspect dog dog
+die
+hello
+inspect lectern
+inspect dog
+inspect hello
+inspect lectern
+inspect lectern
+inspect lectern
+inspect lectern
+inspect dog
+inspect lectern
+take lectern
+help
+inspect lectern
+help
+inv
+inv
+inv
+inv
+drop test
+drop test
+inv
+drop test
+inv
+drop test
+drop test
+inv
+drop test
+drop test
+drop test
+drop test
+drop test
+take test
+take TEST
+inv
+help
+inv
+help
+quot
+quit
+help
+drop test
+take test
+help
+inspect lectern
+inspect door
+quit
+qui
+quit
+help
+use lectern
+help
+Enter dungeon
+help
+inspect lectern
+inspect lectern
+inspect lectern
+inspect lectern
+inspect lectern
+inspect lectern
+Enter dungeon
+help
+use lectern
+inspect lectern
+inspect lectern
+inspect lectern
+inspect lectern
+inspect lectern
+take Spell Book
+Take Spell-book
+inspect lectern
+take spell-book
+inspect spell-book
+take spell-boojk
+take spell-book
+take spell-book
+inspect spell-book
+take spell-book
+take spell-book
+take spell-book
+take spell-book
+inspect spell-book
+drop spell-book
+take spell-book
+take spell-book
+drop spell-book
+take spell-book
+drop spell-book
+help

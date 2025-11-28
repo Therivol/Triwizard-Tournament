@@ -1,0 +1,17 @@
+{
+    "items": {
+        "Lectern": {
+            "inspect": "You walk up to the lectern and view the open parchment. It reads:\n\n    Welcome, wizard, to the 3rd Triwizard task of the 2025 annual Triwizard tournament. We sincerely hope that your journey here has not been too long. For the third task, we have prepared a dungeon filled with dangers, rewards, and ultimately, a chance at the Triwizard cup. This task will test not only your knowledge of spells and the wizarding world, but also your ability to use sound logic in a high stress environment. We hope you are prepared for what lies ahead of you, but if you die, don't worry, you'll be able to restart, but it will count against you. When you commence, by entering through the door, your timer will start. Keep in mind, the faster you find a way out, the more points you will be awarded. Below, you will also find a list of the common wizarding spells, and their uses, if you are in need of a refresher. Good luck, wizard!\n\nP.S. Keep an eye out for trophies.\n\nBelow the parchment you see a small Spell Book, about the size of your hand. Looks like something from your first year of Defense Against the Dark Arts. How simple.",
+            "movable": false,
+            "usable": false,
+            "room": "ENTRY"
+        },
+        "Spell-Book": {
+            "name": "Spell-book",
+            "inspect": "Common spells:\n    Accio - Summons a desired objecrt directly to the caster.\n    Alohomora - Unlocks locked doors or objects.\n    Aguamenti - Produces a stream of water from the wand tip.\n    Expelliarmus - Disarms an opponent by forcing their wand or weapon away.\n    Expecto-Patronum - Conjures a Patronus to defend against dark creatures like Dementors.\n    Lumos - Creates a light at the wand tip.\n    Nox - Extinguishes and light produced by Lumos.\n    Stupefy - Knocks a target out or renders them unconscious.\n    Petrificus-Totalus - Temporarily paralyzes the victim's body.\n    Wingardium-Leviosa - Levitates or moves an object through the air.\n    Reducto - Breaks or blasts apart solid objects.\n    Riddikulus - Transforms a Boggart into something humorous to weaken it.\n    Reparo - Mends broken objects.\n    Inciendio - Conjures fire.",
+            "movable": true,
+            "usable": false,
+            "room": "ENTRY"
+        }
+    }
+}

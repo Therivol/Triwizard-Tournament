@@ -1,0 +1,70 @@
+{
+    "commands": [
+        {
+            "aliases": ["q", "quit"],
+            "length": 1,
+            "help": "Quit/Q: Exits the adventure.",
+            "name": "Quit"
+        },
+        {
+            "aliases": ["h", "help"],
+            "length": 1,
+            "help": "Help/H: Prints useful information.",
+            "name": "Help"
+        },
+        {
+            "aliases": ["inv", "inventory"],
+            "length": 1,
+            "help": "Inventory/Inv: View your inventory.",
+            "name": "Inventory"
+        },
+        {
+            "aliases": ["inspect"],
+            "length": 2,
+            "help": "Inspect <item>: Inspects item.",
+            "name": "Inspect"
+        },
+        {
+            "aliases": ["take"],
+            "length": 2,
+            "help": "Take <item>: Takes item.",
+            "name": "Take"
+        },
+        {
+            "aliases": ["drop"],
+            "length": 2,
+            "help": "Drop <item>: Drops item.",
+            "name": "Drop"
+        },
+        {
+            "aliases": ["use"],
+            "length": 2,
+            "help": "Use <item>: Uses item.",
+            "name": "Use"
+        },
+        {
+            "aliases": ["enter"],
+            "length": 2,
+            "help": "Enter <area>: Enters the given area.",
+            "name": "Enter"
+        },
+        {
+            "aliases": ["exit"],
+            "length": 1,
+            "help": "Exit: Returns to the previous room.",
+            "name": "Exit"
+        },
+        {
+            "aliases": ["cast"],
+            "length": 3,
+            "help": "Cast <spell> <target>: Casts the given spell on the target.",
+            "name": "Cast"
+        },
+        {
+            "aliases": ["scrpt"],
+            "length": 1,
+            "help": "",
+            "name": "DO NOT USE"
+        }
+    ]
+}
